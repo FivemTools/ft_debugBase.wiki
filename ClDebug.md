@@ -6,7 +6,7 @@
 
 Client:
 ```
-TriggerEvent("ft_debug:ClDebug", { data = data })
+TriggerEvent("ft_debug:ClDebug", { data = "data" })
 ```
 
 Server:
