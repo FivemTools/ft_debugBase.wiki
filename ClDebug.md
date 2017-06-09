@@ -4,10 +4,12 @@
 
 # Examples
 
+Client:
 ```
-TriggerClientEvent("ft_debug:ClDebug", { data = data })
+TriggerEvent("ft_debug:ClDebug", { data = data })
 ```
 
+Server:
 ```
-TriggerClientEvent("ft_debug:ClDebug", "data")
+TriggerClientEvent("ft_debug:ClDebug", source, "data")
 ```
