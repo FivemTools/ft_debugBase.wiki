@@ -5,7 +5,7 @@
 * [ft_debug:SvPos](SvPos)
 
 ## Server
-* [ft_debug:SvDebug](ft_debug:SvDebug)
+* [ft_debug:SvDebug](SvDebug)
 
 # Commands
 * [pos](pos)
