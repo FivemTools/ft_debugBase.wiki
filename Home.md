@@ -2,10 +2,11 @@
 
 ## Client
 * [ClDebug](ClDebug)
-* [SvPos](SvPos)
+* [ClPos](ClPos)
 
 ## Server
 * [SvDebug](SvDebug)
+* [SvSavePos](SvSavePos)
 
 # Commands
 * [pos](pos)
