@@ -2,9 +2,6 @@
 
 * data: Array or String
 
-# Result
-Void
-
 # Examples
 
 ```
