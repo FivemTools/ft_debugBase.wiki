@@ -10,3 +10,7 @@ Void
 ```
 TriggerClientEvent("ft_debug:ClDebug", { data = data })
 ```
+
+```
+TriggerClientEvent("ft_debug:ClDebug", "data")
+```
