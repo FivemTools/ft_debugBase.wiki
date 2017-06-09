@@ -8,6 +8,5 @@ Void
 # Examples
 
 ```
-#!lua
 TriggerClientEvent("ft_debug:ClDebug", { data = data })
 ```
