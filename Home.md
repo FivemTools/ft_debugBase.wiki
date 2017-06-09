@@ -7,6 +7,3 @@
 ## Server
 * [SvDebug](SvDebug)
 * [SvSavePos](SvSavePos)
-
-# Commands
-* [pos](pos)
