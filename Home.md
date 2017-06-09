@@ -1,8 +1,8 @@
 # Event
 
 ## Client
-* [ClDebug](ft_debug:ClDebug)
-* [SvPos](ft_debugPlayer:SvPos)
+* [ft_debug:ClDebug](ClDebug)
+* [ft_debug:SvPos](SvPos)
 
 ## Server
 * [ft_debug:SvDebug](ft_debug:SvDebug)
