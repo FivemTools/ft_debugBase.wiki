@@ -6,10 +6,10 @@
 
 Client:
 ```
-TriggerServerEvent("ft_debug:SvDebug", "data")
+TriggerServerEvent("ft_debugBase:SvDebug", "data")
 ```
 
 Server:
 ```
-TriggerEvent("ft_debug:SvDebug", { data = "data" })
+TriggerEvent("ft_debugBase:SvDebug", { data = "data" })
 ```
