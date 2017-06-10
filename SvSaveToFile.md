@@ -7,10 +7,10 @@
 
 Client:
 ```
-TriggerEvent("ft_debugPlayer:SvSaveToFile", "text", "debug")
+TriggerEvent("ft_debugBase:SvSaveToFile", "text", "debug")
 ```
 
 Server:
 ```
-TriggerClientEvent("ft_debugPlayer:SvSaveToFile", source, "text", "debug")
+TriggerClientEvent("ft_debugBase:SvSaveToFile", source, "text", "debug")
 ```
