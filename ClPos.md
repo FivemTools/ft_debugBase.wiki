@@ -6,10 +6,10 @@
 
 Client:
 ```
-TriggerEvent("ft_debugPlayer:ClPos", "name")
+TriggerEvent("ft_debugBase:ClPos", "name")
 ```
 
 Server:
 ```
-TriggerClientEvent("ft_debugPlayer:ClPos", source, "name")
+TriggerClientEvent("ft_debugBase:ClPos", source, "name")
 ```
